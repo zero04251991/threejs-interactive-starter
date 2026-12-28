@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Three.js Interactive Starter — TheSeedWorks</title>
+<link rel="stylesheet" href="./src/style.css" />
+<!--
+  Import map: loads three.js from a pinned CDN version.
+  To work fully offline, download three@0.160.0, place it in ./vendor/,
+  and point these two URLs at the local copies instead.
+-->
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="scene"></canvas>
+
+  <header class="panel" id="title-panel">
+    <h1>🌱 Three.js Interactive Starter</h1>
+    <p>Drag to orbit · Scroll to zoom · Hover and click the objects</p>
+  </header>
+
+  <div class="panel" id="controls-panel">
+    <button id="btn-rotate" type="button">⏸ Auto-rotate</button>
+    <button id="btn-wireframe" type="button">Wireframe: off</button>
+    <button id="btn-colors" type="button">🎨 Randomise colours</button>
+  </div>
+
+  <aside class="panel" id="info-panel">
+    <h2 id="info-title">Nothing selected</h2>
+    <p id="info-text">Click any object in the scene to inspect it here. This panel is plain HTML — style it however you like.</p>
+  </aside>
+
+  <div id="hover-label" hidden></div>
+
+  <footer id="credit">A free seed from TheSeedWorks · MIT License</footer>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
